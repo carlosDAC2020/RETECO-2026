@@ -1,0 +1,22 @@
+services:
+  dev:
+    build:
+      context: .
+      args:
+        RETECO_UPSTREAM_COMMIT: 7ee8acfa711639290bed5ff5b5a5aad9480ba539
+        INSTALL_NEURAL: ${INSTALL_NEURAL:-0}
+    image: reteco-dev:local
+    working_dir: /workspace
+    environment:
+      RETECO_DATA_REVISION: v1.1
+      RETECO_DATA_DIR: /data/reteco_v1_1
+    volumes:
+      - .:/workspace
+      - reteco_data:/data
+      - hf_cache:/root/.cache/huggingface
+    stdin_open: true
+    tty: true
+
+volumes:
+  reteco_data:
+  hf_cache:

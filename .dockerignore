@@ -1,0 +1,10 @@
+.git
+.venv
+data
+runs
+notebooks
+__pycache__
+*.pyc
+*.pyo
+*.log
+*.trec

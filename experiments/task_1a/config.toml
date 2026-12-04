@@ -1,0 +1,32 @@
+[dataset]
+revision = "v1.1"
+track = "track1_tempo"
+data_dir = "/data/reteco_v1_1"
+pilot_domains = ["iota"]
+development_split = "train"
+comparison_split = "dev"
+
+[storage]
+index_root = "/data/experiments/task_1a/indexes"
+output_root = "runs/experiments/task_1a"
+baseline_root = "runs/cloud/bm25-full-20261110T010737Z/baseline"
+
+[embedding]
+model_id = "google/embeddinggemma-300m"
+revision = "57c266a740f537b4dc058e1b0cda161fd15afa75"
+dimensions = 768
+max_input_tokens = 2048
+query_prefix = "task: search result | query: "
+document_prefix = "title: none | text: "
+normalization = "l2"
+similarity = "cosine"
+long_document_policy = "overlapping_token_windows"
+chunk_window_tokens = 512
+chunk_overlap_tokens = 64
+document_score_aggregation = "max_chunk_score"
+
+[evaluation]
+primary_metric = "ndcg_cut_10"
+aggregation = "mean per domain, then mean across domains"
+ranking_output = "trec"
+seed = 42

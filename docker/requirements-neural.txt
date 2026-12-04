@@ -1,0 +1,5 @@
+# Optional CPU-first components for dense retrieval, reranking and local generation.
+# For a GPU host, select and pin a compatible PyTorch/CUDA build before rebuilding.
+sentence-transformers
+faiss-cpu
+accelerate

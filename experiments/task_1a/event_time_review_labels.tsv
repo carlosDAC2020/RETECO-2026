@@ -1,0 +1,61 @@
+case	passage	evidence	time	note
+1	1	partial	unknown	Reproduce la cita de Nordhaus y su horizonte hasta 2100 sin comparar con OMB de 2003.
+1	2	partial	compatible	Explica las tasas de la Circular A-4 de 2003 y sugiere una revisión posterior.
+2	1	direct	compatible	Liga los recortes de subsidios al programa posterior a 1991 y aporta un efecto.
+2	2	partial	compatible	Explica la crisis y las reformas de 1991 en general.
+3	1	partial	wrong	Describe un patrón de miércoles de liquidación y su desaparición tras julio de 1998.
+3	2	partial	unknown	Estudia caídas de fin de mes hasta enero de 2018 sin establecer qué pasó en marzo.
+4	1	partial	not_required	Explica una calculadora nacional por años. Los dos años de la pregunta son un ejemplo y falta la comparación entre ciudades.
+4	2	partial	not_required	Aporta otra descripción de la calculadora nacional con el mismo texto introductorio.
+5	1	direct	not_required	Explica la distinción con conjuntos de información. Gibbons 1992 es una referencia.
+5	2	partial	not_required	Introduce ambos tipos de juegos de forma general.
+6	1	direct	compatible	Describe deflación británica en 2015 y ofrece una explicación causal.
+6	2	partial	compatible	Documenta precios de alimentos en Reino Unido en 2015. Es evidencia sectorial.
+7	1	partial	compatible	Aporta contexto sobre velocidad del dinero durante los años setenta.
+7	2	direct	compatible	Explica por qué M1 puede ser insuficiente y ofrece el agregado M2 para 1970–1980.
+8	1	direct	not_required	Separa preferencia temporal, inflación y riesgo para una inversión.
+8	2	partial	not_required	Explica preferencia temporal. No desarrolla todos los componentes de la tasa.
+9	1	partial	not_required	Describe el modelo estático y la diferencia entre corto y largo plazo.
+9	2	direct	not_required	Identifica la versión dinámica que trabaja con inflación y crecimiento.
+10	1	partial	unknown	Aporta causas del lento progreso de la pobreza extrema sin identificar la serie UNDP 2023–2024.
+10	2	partial	unknown	Aporta una causa asociada al conflicto. No establece la evolución citada en la pregunta.
+11	1	partial	compatible	Relaciona bancos y tenencia de bonos a partir de requisitos de liquidez. Falta la serie de tenencias.
+11	2	partial	compatible	Describe tenencias obligatorias en bancos de reserva y dividendos durante parte del intervalo.
+12	1	partial	not_required	Aporta un mecanismo distributivo de la expansión monetaria sin probar el argumento entre cohortes.
+12	2	partial	not_required	Repite esencialmente el mismo mecanismo del otro pasaje.
+13	1	partial	not_required	Expone interacciones de dos tratamientos y Post. Falta modelar la interacción adicional de interés.
+13	2	partial	not_required	Explica supuestos y covariables de DiD sin especificar el modelo pedido.
+14	1	direct	not_required	Responde a la posibilidad teórica en el largo plazo. 1996 corresponde a datos de ejemplo.
+14	2	partial	not_required	Repite una objeción sobre el largo plazo sin resolverla en el fragmento.
+15	1	none	unknown	Cifras de remuneración semanal de otra serie y trimestre. No define la unidad de Eurostat.
+15	2	none	unknown	Presenta publicaciones sobre inflación británica, no metadatos de remuneración.
+16	1	partial	wrong	Describe la abolición de los distintivos tras la revolución, el cambio inverso al de 1943.
+16	2	direct	compatible	Vincula las hombreras de 1943 con el restablecimiento del cuerpo de oficiales.
+17	1	partial	wrong	La orden de registrar y entregar radios que documenta corresponde a la ocupación de 1941–1944. Aporta contexto anterior.
+17	2	partial	unknown	Habla de radiodifusión estatal sin establecer la legalidad de poseer receptores en los años treinta.
+18	1	direct	compatible	Aporta medidas del siglo XIV sobre el porte de armas en Venecia.
+18	2	none	unknown	Enumera castigos venecianos, sin evidenciar las reglas de porte.
+19	1	direct	compatible	Explica la función logística del canal para los aliados en la guerra.
+19	2	direct	compatible	Vincula el valor estratégico del canal con el acortamiento de la ruta aliada.
+20	1	direct	compatible	Señala que no se reveló la identidad y aporta una investigación que cuestionó el relato.
+20	2	partial	compatible	Ofrece referencias del episodio y fechas, sin evidencia directa de las identidades.
+21	1	direct	compatible	Da el contexto de Restauración y distingue la concesión de marzo de 1664 de la conquista.
+21	2	direct	compatible	Explica el mecanismo jurídico y las motivaciones de la concesión de 1664.
+22	1	partial	compatible	Identifica a Horrocks y su mando en Market Garden sin establecer el acceso a ULTRA.
+22	2	direct	compatible	Aporta una afirmación sobre el acceso de Horrocks en esa operación y la atribuye a fuentes.
+23	1	direct	compatible	Describe duración, defensa y retirada de la cabeza de puente de Kubán en 1943.
+23	2	direct	compatible	Liga el abastecimiento del enclave en 1943 con el cruce de Kerch y sus limitaciones.
+24	1	partial	unknown	Discute posible reutilización de forma especulativa sin confirmarla para Jerusalén del siglo I.
+24	2	direct	compatible	Aporta una fuente que argumenta reutilización a partir de indicios en Jerusalén del siglo I.
+25	1	direct	compatible	Aporta hechos de expansión y administración mongola en el Amur en el siglo XIII.
+25	2	partial	compatible	Repite el planteamiento y fechas de campañas sin aportar evidencia nueva sobre el límite septentrional.
+26	1	partial	compatible	Cubre polarización desde los años treinta, pero aclara que su medida no establece posiciones específicas.
+26	2	partial	unknown	Aporta contexto de facciones demócratas, con comentarios recientes y escasa evidencia fechada sobre políticas de 1935.
+27	1	partial	compatible	Da cronología de la campaña hasta diciembre de 1941. Aporta más sobre decisiones alemanas que sobre la importancia soviética.
+27	2	partial	compatible	Ubica Moscú en la campaña de 1941–1942 y explica su importancia como objetivo alemán.
+28	1	direct	compatible	Discute directamente el escenario contrafactual de Stalin en 1945 y su contexto.
+28	2	partial	compatible	Discute el escenario para Estados Unidos en la misma fase de la guerra.
+29	1	partial	compatible	Discute contrafactuales y capacidad durante la Segunda Guerra Mundial sin identificar una fuente sobre la paz negociada solicitada.
+29	2	partial	wrong	Discute una paz negociada a partir de operaciones de 1917 en la Primera Guerra Mundial.
+30	1	direct	not_required	Identifica a la policía financiera soviética y explica mecanismos de control. No se pide una fecha puntual.
+30	2	partial	not_required	Describe control estatal y sanciones sin identificar con la misma precisión el ente fiscalizador.
